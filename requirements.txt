@@ -1,0 +1,16 @@
+# Face Recognition Attendance System - Requirements
+# Install using: pip install -r requirements.txt
+
+# Core Dependencies
+opencv-contrib-python>=4.8.0
+face-recognition>=1.3.0
+numpy>=1.24.0
+Pillow>=10.0.0
+openpyxl>=3.1.0
+
+# face_recognition dependencies (installed automatically)
+# dlib>=19.24.0
+# cmake (required for dlib installation)
+
+# Note: On Windows, you may need to install Visual Studio Build Tools
+# and cmake before installing dlib/face_recognition
